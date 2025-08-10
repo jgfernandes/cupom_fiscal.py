@@ -73,22 +73,22 @@ O **OCR Enhancer para Cupons Fiscais** é uma ferramenta profissional de reconhe
 3. **Idioma**: Selecione "Portuguese" durante a instalação
 4. **Caminho**: Instalação padrão em `C:\Program Files\Tesseract-OCR\`
 5. **Configuração**: Adicione ao PATH do sistema ou configure no código:
-   ```python
-   pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
-   ```
+     ```python
+     pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
+     ```
 
 #### **Linux** 🐧
 ```bash
 sudo apt update
-sudo apt install tesseract-ocr
-sudo apt install tesseract-ocr-por  # Idioma português
-```
+   sudo apt install tesseract-ocr
+   sudo apt install tesseract-ocr-por  # Idioma português
+   ```
 
 #### **macOS** 🍎
 ```bash
-brew install tesseract
-brew install tesseract-lang  # Inclui pacotes de idiomas
-```
+   brew install tesseract
+   brew install tesseract-lang  # Inclui pacotes de idiomas
+   ```
 
 ### 📦 **Instalação das Dependências Python**
 
@@ -382,8 +382,8 @@ pip install -r requirements.txt
 
 4. **Run the program:**
 ```bash
-python main.py
-```
+   python main.py
+   ```
 
 ### 🚀 **Quick Installation (Windows)**
 ```bash
